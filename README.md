@@ -9,6 +9,7 @@ repository is private; this repository exists only to distribute signed builds.
 
 - APK: [origin-agent-v0.2.0.apk](https://github.com/SirCollins-Agency/OriginAgent-Downloads/releases/download/v0.2.0/origin-agent-v0.2.0.apk)
 - Checksums: [SHA256SUMS.txt](https://github.com/SirCollins-Agency/OriginAgent-Downloads/releases/download/v0.2.0/SHA256SUMS.txt)
+- Mirror (Appwrite Storage): [download](https://fra.cloud.appwrite.io/v1/storage/buckets/downloads/files/origin-agent-v0.2.0/download?project=6b1d1bf60017dd0ef7d7) — same binary, same SHA-256
 - Landing page: https://sircollins-agency.github.io/OriginAgent-Downloads/
 
 Requires Android 8.0 (API 26) or newer. Alpha builds are signed with the
